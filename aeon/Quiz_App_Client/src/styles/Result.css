@@ -1,0 +1,128 @@
+flex-center {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background: var(--gray-50);
+  border: 2px solid var(--gray-200);
+  border-radius: 16px;
+  padding: 3rem;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.container .flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.container .flex:last-child {
+  border-bottom: none;
+}
+
+.container .flex span {
+  font-size: 1.2rem;
+  color: var(--gray-700);
+  font-weight: 500;
+}
+
+.container .flex span.achive {
+  font-weight: 700;
+  color: var(--secondary-color);
+  font-size: 1.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin: 2rem 0;
+  border: 1px solid var(--gray-200);
+}
+
+.table-header {
+  color: var(--light-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  background-color: var(--primary-color);
+  padding: 16px 12px;
+}
+
+.table-header > tr > td {
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table-header > tr > td:last-child {
+  border-right: none;
+}
+
+.table-body {
+  font-size: 1rem;
+  text-align: center;
+  color: var(--gray-800);
+  background: var(--light-color);
+  padding: 16px 12px;
+  font-weight: 500;
+}
+
+.table-body:nth-child(even) {
+  background: var(--gray-50);
+}
+
+.table-body:hover {
+  background: var(--gray-100);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    margin: 20px;
+    padding: 24px;
+    max-width: none;
+  }
+  
+  .container .title {
+    font-size: 2rem;
+  }
+  
+  .container .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  ul li label {
+    font-size: 1rem;
+    padding: 16px 16px 16px 50px;
+  }
+  
+  #form .userid {
+    width: 100%;
+  }
+  
+  .flex-center {
+    padding: 2rem;
+  }
+}
+
+/* Additional Professional Touches */
+.container .btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(37 99 235 / 0.3);
+}
+
+.container .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Smooth transitions */
+* {
+  scroll-behavior: smooth;
+}
